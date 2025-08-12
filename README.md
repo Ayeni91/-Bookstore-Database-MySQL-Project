@@ -28,7 +28,7 @@ The Bookstore database includes tables for:
 
 ## 🖼️ Entity Relationship Diagram (ERD)
 
-![Entity Relationship Diagram](bookstore_ERD.png)
+![Entity Relationship Diagram](BookStore_ERD.png)
 
 
 The ERD shows the relationships between tables, primary keys, and foreign keys for better database understanding.
